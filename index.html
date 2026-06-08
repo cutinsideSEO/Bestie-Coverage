@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ביטוח דירה לנזקי מים וצנרת - מה הכיסוי כולל ואיך משווים | Bestie</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;700;900&display=swap');
+        
+        body {
+            font-family: 'Heebo', sans-serif;
+            background-image: radial-gradient(#e5e7eb 1px, transparent 1px);
+            background-size: 20px 20px;
+            background-color: #ffffff;
+        }
+
+        .section-divider {
+            border-bottom: 2px solid #e5e7eb;
+        }
+        
+        /* Bestie Brand Colors */
+        .bg-bestie-red {
+            background-color: #ff2000;
+        }
+        .text-bestie-red {
+            color: #ff2000;
+        }
+        .hover-bg-bestie-dark:hover {
+            background-color: #cc1a00;
+        }
+        
+        /* Custom Button Styles */
+        .btn-primary {
+            background-color: #ff2000;
+            color: white;
+            transition: all 0.3s ease;
+        }
+        .btn-primary:hover {
+            background-color: #cc1a00;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(255, 32, 0, 0.2);
+        }
+
+        /* Platform Table Layout UI */
+        .platform-table-container {
+            background: #ffffff;
+            border-radius: 1.5rem;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.06);
+            overflow: hidden;
+            border: 1px solid #f3f4f6;
+        }
+        .platform-row {
+            display: grid;
+            grid-template-columns: 240px repeat(3, 1fr);
+            border-bottom: 1px solid #f3f4f6;
+        }
+        .platform-cell {
+            padding: 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: #4b5563;
+            border-left: 1px solid #f9fafb;
+        }
+        .label-cell {
+            background: #f9fafb;
+            color: #111827;
+            font-weight: 800;
+            justify-content: flex-start;
+            padding-right: 1.5rem;
+            text-align: right;
+            border-left: 2px solid #f3f4f6;
+        }
+        .highlight-included {
+            color: #059669; /* green-600 */
+            font-weight: 800;
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- HEADER -->
+    <header class="border-b border-gray-100 py-4 sticky top-0 bg-white/95 z-50 shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 flex justify-between items-center">
+            <div class="flex items-center gap-4">
+                <div class="font-black text-2xl tracking-tighter text-bestie-red">bestie</div>
+                <span class="text-xs font-normal text-gray-400 self-end mb-1">(Wireframe)</span>
+            </div>
+            <nav class="hidden md:flex gap-8 text-sm font-bold text-gray-500">
+                <a href="#" class="hover:text-gray-900 transition">ביטוח רכב</a>
+                <a href="#" class="text-gray-900 underline underline-offset-4 decoration-bestie-red decoration-2">ביטוח דירה</a>
+                <a href="#" class="hover:text-gray-900 transition">ביטוח נסיעות</a>
+                <a href="#" class="hover:text-gray-900 transition">משכנתא</a>
+            </nav>
+            <div class="md:hidden">
+                <i class="fas fa-bars text-xl text-gray-800"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- BREADCRUMBS -->
+    <div class="bg-white/80 py-2 border-b border-gray-100 backdrop-blur-sm">
+        <div class="max-w-6xl mx-auto px-4 text-xs text-gray-400 font-mono text-right">
+            דף הבית &gt; ביטוח דירה &gt; כיסויים והרחבות &gt; <span class="text-gray-900 font-bold bg-yellow-50 px-1">ביטוח דירה לנזקי מים וצנרת</span>
+        </div>
+    </div>
+
+    <!-- 1. HERO SECTION -->
+    <div class="py-12 md:py-20 section-divider bg-white relative overflow-hidden">
+        <div class="max-w-6xl mx-auto px-4 flex flex-col items-center md:items-start gap-8 text-center md:text-right">
+            
+            <div class="flex flex-col md:flex-row items-center gap-12 w-full">
+                <!-- Right Side: Content -->
+                <div class="md:w-1/2 z-10">
+                    <span class="text-xs font-bold text-bestie-red tracking-wider uppercase bg-red-50 px-3 py-1.5 rounded-full inline-block mb-4">כיסוייים בביטוח דירה</span>
+                    <h1 class="text-4xl md:text-5xl font-black text-gray-900 mb-4 leading-tight text-right text-pretty">
+                        ביטוח דירה לנזקי מים וצנרת
+                    </h1>
+                    
+                    <p class="text-lg text-gray-600 mb-6 leading-relaxed text-right text-pretty">
+                        כיסוי לנזקי מים וצנרת הוא כיסוי שניתן במסגרת ביטוח דירה, כאשר היקף הכיסוי, התנאים ואופן הטיפול במקרה נזק עשויים להשתנות בין פוליסות וחברות ביטוח.
+                    </p>
+
+                    <p class="text-sm text-gray-400 mb-8 leading-relaxed text-right text-pretty">
+                        לפני שבוחרים פוליסת ביטוח דירה, חשוב לבדוק האם הכיסוי כלול, מה בדיוק מכוסה, ומהם התנאים המלאים שיקבעו את אופן המימוש במקרה של נזק.
+                    </p>
+                    
+                    <div class="mb-10 text-right">
+                        <button class="btn-primary px-8 py-4 rounded-full font-bold text-lg shadow-xl w-full sm:w-auto text-center transition-all hover:scale-105">
+                            השוו הצעות ביטוח דירה
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Left Side: Visual Sketch/Illustration -->
+                <div class="md:w-1/2 w-full flex justify-center md:justify-end relative">
+                    <div class="absolute top-0 left-10 w-64 h-64 bg-red-50 rounded-full blur-3xl -z-10 opacity-60"></div>
+                    <div class="relative w-full max-w-md">
+                        <div class="wireframe-box h-80 w-full rounded-2xl bg-white border-4 border-gray-100 shadow-2xl relative overflow-hidden group p-8 flex flex-col justify-between">
+                            <div class="flex justify-between items-start w-full">
+                                <span class="bg-gray-100 text-gray-400 font-mono text-[10px] px-2 py-1 rounded">MOCK_ILLUSTRATION</span>
+                                <i class="fas fa-tint text-4xl text-blue-400 opacity-60"></i>
+                            </div>
+                            <!-- Mock Home Water Pipeline representation -->
+                            <div class="w-full space-y-3">
+                                <div class="h-2 bg-blue-100 rounded w-full"></div>
+                                <div class="h-2 bg-blue-100 rounded w-5/6"></div>
+                                <div class="h-10 bg-gray-50 border border-gray-200 rounded-lg flex items-center justify-between px-3 mt-4">
+                                    <span class="text-xs text-gray-400 font-bold">ביטוח מבנה + תכולה</span>
+                                    <div class="w-4 h-4 bg-green-500 rounded-full flex items-center justify-center text-[10px] text-white"><i class="fas fa-check"></i></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3 Value points - Horizontal Spread -->
+            <div class="flex flex-col md:flex-row gap-4 md:gap-12 justify-between items-center md:items-start w-full border-t border-gray-100 pt-10 mt-4">
+                <div class="flex items-center gap-3 text-base font-bold text-gray-700 md:flex-1 justify-center md:justify-start">
+                    <i class="fas fa-check-circle text-bestie-red text-lg"></i>
+                    <span>השוואת הצעות ביטוח דירה ממספר חברות</span>
+                </div>
+                <div class="flex items-center gap-3 text-base font-bold text-gray-700 md:flex-1 justify-center">
+                    <i class="fas fa-check-circle text-bestie-red text-lg"></i>
+                    <span>מחיר, כיסויים ותנאים במקום אחד</span>
+                </div>
+                <div class="flex items-center gap-3 text-base font-bold text-gray-700 md:flex-1 justify-center md:justify-end">
+                    <i class="fas fa-check-circle text-bestie-red text-lg"></i>
+                    <span>תהליך קצר, חינמי וללא התחייבות</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2. CENTRAL ARTICLE GUIDE SECTION -->
+    <div class="py-16 section-divider bg-gray-50/50 text-right">
+        <div class="max-w-4xl mx-auto px-4">
+            <div class="mb-12 text-center md:text-right border-b border-gray-200 pb-6">
+                <h2 class="text-3xl font-black text-gray-900 mb-4">מה חשוב לדעת על כיסוי נזקי מים וצנרת בביטוח דירה?</h2>
+                <p class="text-gray-500">ורם איפסום דולור סיט אמט, קונסקטורר אדיפיסינג אלית להאמית קרהשק סכעיט דז מא, מנכם למטכין נשואי מנורךגולר מונפרר סוברט לורם שבצק יהול, לכנוץ בעריר גק ליץ, ושבעגט. לורם איפסום דולור סיט אמט, קונסקטורר אדיפיסינג אלית. סת אלמנקום ניסי נון ניבאה. דס איאקוליס וולופטה דיאם. וסטיבולום אט דולור, קראס אגת לקטוס וואל אאוגו וסטיבולום סוליסי טידום בעליק. קונדימנטום קורוס בליקרה, נונסטי קלובר בריקנה סטום, לפריקך תצטריק לרטי.
+</p>
+            </div>
+
+            <div class="space-y-12">
+                <!-- Subtopic 1 -->
+                <div class="prose max-w-none">
+                    <h3 class="text-xl font-bold text-gray-950 mb-3 flex items-center gap-2">
+                        <span class="w-1.5 h-6 bg-bestie-red rounded-full block"></span>
+                        איפה הכיסוי מופיע בביטוח הדירה (מבנה או תכולה)?
+                    </h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        נזקי מים יכולים לפגוע בשני מישורים נפרדים של הדירה שלכם, ולכן הכיסוי מחולק בהתאם לשני חלקי הפוליסה המרכזיים:
+                    </p>
+                    <ul class="list-disc list-inside space-y-2 mt-3 text-gray-600 pr-4">
+                        <li><strong>ביטוח מבנה:</strong> מכסה נזקים שנגרמו לקירות, לתקרה, לריצוף, למערכות הצנרת האינטגרליות ולמתקנים קבועים של הבית כתוצאה מפיצוץ צינור או דליפה.</li>
+                        <li><strong>ביטוח תכולה:</strong> מכסה נזקי רטיבות או הצפה שפגעו ברכוש הנייד שלכם בתוך הבית – רהיטים, מכשירי חשמל, שטיחים, בגדים וחפצי ערך אחרים.</li>
+                    </ul>
+                </div>
+
+                <!-- Subtopic 2 -->
+                <div class="prose max-w-none">
+                    <h3 class="text-xl font-bold text-gray-950 mb-3 flex items-center gap-2">
+                        <span class="w-1.5 h-6 bg-bestie-red rounded-full block"></span>
+                        מה הכיסוי עשוי לכלול בפועל?
+                    </h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        במקרה של כשל במערכת הצנרת, עלויות הטיפול יכולות להצטבר במהירות. פוליסה איכותית עשויה לכלול שיפוי או כיסוי עבור המרכיבים הבאים:
+                    </p>
+                    <ul class="list-disc list-inside space-y-2 mt-3 text-gray-600 pr-4">
+                        <li><strong>איתור הנזילה:</strong> עלויות איתור מקור הדליפה, לעיתים באמצעות שימוש בטכנולוגיות מתקדמות כמו מצלמה תרמית או מד לחץ.</li>
+                        <li><strong>תיקון הצנרת:</strong> תיקון או החלפה של מקטע הצינור הפגום שגרם לנזילת המים.</li>
+                        <li><strong>תיקון נזקי המשנה:</strong> פתיחה וסגירה של הריצוף או הקיר לצורך גישה לצנרת, ייבוש קירות רטובים, תיקוני טיח, שפכטל וצבע לשיקום המראה המקורי.</li>
+                    </ul>
+                </div>
+
+                <!-- Highlight Tip box -->
+                <div class="bg-blue-50 border-r-4 border-blue-400 p-5 rounded-l-2xl my-6">
+                    <h4 class="font-bold text-blue-900 mb-2 flex items-center gap-2">
+                        <i class="fas fa-info-circle text-lg"></i>
+                        שים לב להסדרי שרברבים
+                    </h4>
+                    <p class="text-sm text-blue-800 leading-relaxed">
+                        ישנן פוליסות המציעות תיקון אך ורק באמצעות <strong>שרברב שבהסדר</strong> (מטעם חברת הביטוח), בעוד פוליסות אחרות או הרחבות בתשלום מאפשרות לכם להביא <strong>שרברב פרטי</strong> ולקבל החזר כספי בהתאם למגבלות הפוליסה. מומלץ לבדוק מהו מסלול הטיפול המועדף עליכם.
+                    </p>
+                </div>
+
+                <!-- Subtopic 3 -->
+                <div class="prose max-w-none">
+                    <h3 class="text-xl font-bold text-gray-950 mb-3 flex items-center gap-2">
+                        <span class="w-1.5 h-6 bg-bestie-red rounded-full block"></span>
+                        תנאים, מגבלות וחריגים שחשוב לבדוק
+                    </h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        ביטוח הדירה נועד לכסות נזקים בלתי צפויים, פתאומיים ותאונתיים בלבד. לכן, חשוב להבין שחברות הביטוח מחריגות מקרים מסוימים מהכיסוי הסטנדרטי:
+                    </p>
+                    <ul class="list-disc list-inside space-y-2 mt-3 text-gray-600 pr-4">
+                        <li><strong>הזנחה ובלאי טבעי:</strong> רטיבות מתמשכת שנובעת מהזנחה של שנים או בלאי טבעי של הצנרת שלא טופל בזמן, לרוב לא תהיה מכוסה.</li>
+                        <li><strong>חדירת מי גשמים (נזקי איטום):</strong> חלחול מים מהגג או מהקירות החיצוניים עקב בעיית איטום של המבנה אינו נחשב לנזק צנרת ואינו מכוסה בפוליסה הסטנדרטית.</li>
+                        <li><strong>נזק שנגרם עקב עבודות שיפוץ עצמאיות:</strong> נזקים שבוצעו במהלך עבודות בניה או שיפוץ פרטיות שלא באמצעות בעל מקצוע מורשה.</li>
+                    </ul>
+                </div>
+
+                <!-- Subtopic 4 -->
+                <div class="prose max-w-none">
+                    <h3 class="text-xl font-bold text-gray-950 mb-3 flex items-center gap-2">
+                        <span class="w-1.5 h-6 bg-bestie-red rounded-full block"></span>
+                        אופן הפיצוי והמימוש במקרה של נזק
+                    </h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        במקרה של אירוע ביטוחי, המימוש יתבצע על פי מסלול השרברב שבחרתם בעת רכישת הפוליסה. יש לשים לב למושג <strong>השתתפות עצמית</strong>: גובה ההשתתפות העצמית בבחירת שרברב שבהסדר נמוך משמעותית מאשר השתתפות עצמית עבור תיקון של שרברב פרטי שבחרתם באופן עצמאי.
+                    </p>
+                </div>
+
+                <!-- Subtopic 5 -->
+                <div class="prose max-w-none">
+                    <h3 class="text-xl font-bold text-gray-950 mb-3 flex items-center gap-2">
+                        <span class="w-1.5 h-6 bg-bestie-red rounded-full block"></span>
+                        מצבים גבוליים וכיסויים קרובים
+                    </h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        צרכנים רבים מתבלבלים בין נזקי צנרת פנימיים לבין נזקי איטום או הצפות ממקור חיצוני. נזקי צנרת מתייחסים אך ורק למערכת המים והביוב של הדירה עצמה. אם נגרמה הצפה ממי גשמים או חדירת נוזלים דרך הגג, מדובר בבעיית תחזוקה/איטום שעל ועד הבית או בעל הנכס לפתור באופן עצמאי, ללא קשר לביטוח המבנה הבסיסי.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 3. WHY COMPARE SECTION & BESTIE PLATFORM UI MOCK -->
+    <div class="py-16 section-divider bg-white text-right">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-black text-gray-900 mb-4">השוואת הצעות ביטוח דירה - הדרך לבחור נכון</h2>
+                <p class="text-gray-500 max-w-2xl mx-auto text-lg">השוואה בין כמה הצעות ביטוח דירה יכולה לעזור לכם לחסוך בעלויות הביטוח ולקבל החלטה מדויקת יותר לגבי הפוליסה שמתאימה לכם. הסיבות המרכזיות לכך:</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <!-- Right Side: 2 Numbered Points -->
+                <div class="lg:col-span-5 space-y-8">
+                    <div class="flex gap-4">
+                        <div class="shrink-0 w-10 h-10 bg-red-50 rounded-full flex items-center justify-center text-bestie-red font-bold shadow-sm">01</div>
+                        <div>
+                            <h4 class="font-bold text-lg mb-2 text-gray-900">המחיר משתנה לפי פרטי הדירה והפוליסה</h4>
+                            <p class="text-sm text-gray-500 leading-relaxed">מחיר ביטוח דירה אינו אחיד, והוא מושפע מפרמטרים שונים כמו סוג הנכס, גילו, מיקום הדירה, שווי המבנה או התכולה, אמצעי מיגון, עבר ביטוחי ונתונים נוספים הרלוונטיים לפוליסה. לכן, גם כאשר מחפשים ביטוח דירה לאותו צורך, חשוב לראות איך חברות ביטוח שונות מתמחרות את אותה בקשה ומה כל הצעה כוללת ביחס למחיר.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <div class="shrink-0 w-10 h-10 bg-red-50 rounded-full flex items-center justify-center text-bestie-red font-bold shadow-sm">02</div>
+                        <div>
+                            <h4 class="font-bold text-lg mb-2 text-gray-900">לא רק מחיר, גם כיסויים ותנאי פוליסה</h4>
+                            <p class="text-sm text-gray-500 leading-relaxed">גם כאשר משווים הצעות ביטוח דירה עבור אותו פרופיל, יייתכנו הבדלים בין חברות הביטוח - לא רק במחיר, אלא גם בכיסויים, בהרחבות, בחריגים, בגובה ההשתתפות העצמית ובאופן הטיפול במקרה של נזק. השוואה בין כמה הצעות מאפשרת להבין טוב יותר מה כל חברה מציעה, ולבחור את ההצעה המתאימה ביותר עבורכם.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Left Side: Visual Bestie Comparison Platform Mockup -->
+                <div class="lg:col-span-7 w-full bg-white rounded-2xl shadow-xl border border-gray-100 overflow-hidden">
+                    <div class="bg-gray-50 p-3 border-b border-gray-200 flex justify-between items-center">
+                        <span class="text-xs font-bold text-gray-400 uppercase tracking-widest">מערכת השוואת בסטי - ביטוח דירה</span>
+                        <div class="flex gap-1">
+                            <div class="w-2 h-2 rounded-full bg-gray-200"></div>
+                            <div class="w-2 h-2 rounded-full bg-gray-200"></div>
+                            <div class="w-2 h-2 rounded-full bg-gray-200"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-right text-xs min-w-[500px]">
+                            <thead>
+                                <tr class="bg-gray-50/50 text-gray-400 font-bold border-b border-gray-100">
+                                    <th class="py-3 pr-4">חברה מבטחת</th>
+                                    <th class="py-3 text-center">הצעה שנתית</th>
+                                    <th class="py-3 text-center bg-red-50 text-bestie-red">נזקי מים וצנרת (כיסוי מודגש)</th>
+                                    <th class="py-3 text-center">הסדר שרברב</th>
+                                </tr>
+                            </thead>
+                            <tbody class="font-bold">
+                                <tr class="border-b border-gray-100">
+                                    <td class="py-4 pr-4 text-blue-900 italic text-sm">חברה א׳</td>
+                                    <td class="py-4 text-center text-gray-800">₪840</td>
+                                    <td class="py-4 text-center text-green-600 bg-red-50/20">كلול בפוליסה</td>
+                                    <td class="py-4 text-center text-gray-500">שרברב הסדר / פרטי</td>
+                                </tr>
+                                <tr class="bg-gray-50/30 border-b border-gray-100">
+                                    <td class="py-4 pr-4 text-red-600 text-sm">חברה ב׳</td>
+                                    <td class="py-4 text-center text-gray-800">₪920</td>
+                                    <td class="py-4 text-center text-green-600 bg-red-50/20">כלול בפוליסה</td>
+                                    <td class="py-4 text-center text-gray-500">שרברב הסדר בלבד</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-4 pr-4 text-green-800 text-sm">חברה ג׳</td>
+                                    <td class="py-4 text-center text-gray-800">₪790</td>
+                                    <td class="py-4 text-center text-amber-500 bg-red-50/20">בתוספת תשלום</td>
+                                    <td class="py-4 text-center text-gray-500">שרברב פרטי בלבד</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CTA -->
+            <div class="mt-12 text-center">
+                <button class="btn-primary px-10 py-3.5 rounded-full font-bold shadow-lg transition transform hover:scale-105">
+                    השוו הצעות ביטוח דירה
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 4. WHY BESTIE SECTION -->
+    <div class="py-16 section-divider bg-gray-50/50 text-center text-pretty">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-3xl font-black text-gray-900 mb-12">למה להשוות ביטוח דירה בבסטי?</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="bg-white p-8 rounded-3xl border border-gray-100 shadow-sm hover:shadow-md transition duration-300">
+                    <div class="w-14 h-14 bg-red-50 text-bestie-red rounded-full flex items-center justify-center mx-auto mb-6 text-xl">
+                        <i class="far fa-clock"></i>
+                    </div>
+                    <h4 class="font-bold text-xl mb-3 text-gray-900">חוסכים בזמן ובמאמץ</h4>
+                    <p class="text-sm text-gray-500 leading-relaxed">בסטי מרכזת עבורכם הצעות ביטוח דירה במקום אחד, כך שלא צריך לבדוק כל חברת ביטוח בנפרד.</p>
+                </div>
+                <!-- Card 2 -->
+                <div class="bg-white p-8 rounded-3xl border border-gray-100 shadow-sm hover:shadow-md transition duration-300">
+                    <div class="w-14 h-14 bg-red-50 text-bestie-red rounded-full flex items-center justify-center mx-auto mb-6 text-xl">
+                        <i class="fas fa-list-ul"></i>
+                    </div>
+                    <h4 class="font-bold text-xl mb-3 text-gray-900">משווים מחיר, כיסויים ותנאים</h4>
+                    <p class="text-sm text-gray-500 leading-relaxed">אפשר לבחון את המחיר לצד הכיסויים, ההרחבות ותנאי הפוליסה שמאחורי כל הצעה.</p>
+                </div>
+                <!-- Card 3 -->
+                <div class="bg-white p-8 rounded-3xl border border-gray-100 shadow-sm hover:shadow-md transition duration-300">
+                    <div class="w-14 h-14 bg-red-50 text-bestie-red rounded-full flex items-center justify-center mx-auto mb-6 text-xl">
+                        <i class="far fa-handshake"></i>
+                    </div>
+                    <h4 class="font-bold text-xl mb-3 text-gray-900">תהליך פשוט וללא התחייבות</h4>
+                    <p class="text-sm text-gray-500 leading-relaxed">עונים על כמה שאלות, מקבלים הצעות רלוונטיות, ומשווים בצורה ברורה ונוחה לפני קבלת החלטה.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 5. HOW IT WORKS SECTION -->
+    <div class="py-16 bg-white section-divider text-center">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-3xl font-black text-gray-900 mb-16">איך זה עובד?</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 relative">
+                <!-- Step 1 -->
+                <div class="flex flex-col items-center relative z-10">
+                    <div class="text-7xl font-black text-bestie-red/10 absolute -top-8 select-none">01</div>
+                    <div class="w-12 h-12 rounded-full bg-bestie-red text-white flex items-center justify-center font-bold text-lg mb-4 relative z-10">1</div>
+                    <h4 class="font-bold text-xl mb-2 text-gray-900">עונים על כמה שאלות</h4>
+                    <p class="text-sm text-gray-500 max-w-xs leading-relaxed">ממלאים פרטים בסיסיים על הדירה, סוג הביטוח הרצוי והכיסויים שחשוב לכם לבדוק.</p>
+                </div>
+                
+                <!-- Step 2 -->
+                <div class="flex flex-col items-center relative z-10">
+                    <div class="text-7xl font-black text-bestie-red/10 absolute -top-8 select-none">02</div>
+                    <div class="w-12 h-12 rounded-full bg-bestie-red text-white flex items-center justify-center font-bold text-lg mb-4 relative z-10">2</div>
+                    <h4 class="font-bold text-xl mb-2 text-gray-900">מקבלים הצעות מחברות הביטוח</h4>
+                    <p class="text-sm text-gray-500 max-w-xs leading-relaxed">בסטי מציגה הצעות ביטוח דירה ממספר חברות, בהתאם לפרטים המדויקים שמסרתם.</p>
+                </div>
+                
+                <!-- Step 3 -->
+                <div class="flex flex-col items-center relative z-10">
+                    <div class="text-7xl font-black text-bestie-red/10 absolute -top-8 select-none">03</div>
+                    <div class="w-12 h-12 rounded-full bg-bestie-red text-white flex items-center justify-center font-bold text-lg mb-4 relative z-10">3</div>
+                    <h4 class="font-bold text-xl mb-2 text-gray-900">בוחרים את ההצעה המתאימה</h4>
+                    <p class="text-sm text-gray-500 max-w-xs leading-relaxed">משווים בקלות בין מחיר, כיסויים ותנאים, ובוחרים את ההצעה שהכי מתאימה לכם.</p>
+                </div>
+            </div>
+
+            <!-- CTA -->
+            <div class="mt-16 text-center">
+                <button class="btn-primary px-12 py-4 rounded-full font-bold text-xl shadow-xl hover:scale-105 transition-transform">
+                    להשוואת ביטוח דירה בבסטי
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 6. FAQ SECTION (ACCORDION) -->
+    <div class="py-16 section-divider bg-gray-50">
+        <div class="max-w-3xl mx-auto px-4 text-right">
+            <h2 class="text-3xl font-black mb-10 text-center text-gray-900">שאלות נפוצות על נזקי מים וצנרת</h2>
+            <div class="space-y-4">
+                <details class="group bg-white rounded-xl border border-gray-200 transition-all shadow-sm">
+                    <summary class="flex justify-between items-center font-bold cursor-pointer p-5 list-none text-gray-800 text-right">
+                        <span>האם ביטוח מבנה מכסה רטיבות?</span>
+                        <span class="transition group-open:rotate-180 text-bestie-red"><i class="fas fa-chevron-down"></i></span>
+                    </summary>
+                    <div class="text-gray-600 p-5 border-t border-gray-100 text-sm leading-relaxed text-right">
+                        ביטוח המבנה מכסה רטיבות רק במידה והיא נגרמה כתוצאה מכשל פתאומי במערכת האינסטלציה (נזילה פעילה). רטיבות שנובעת מבעיות איטום, חדירת גשם או בלאי קירות חיצוניים בדרך כלל אינה מכוסה.
+                    </div>
+                </details>
+                <details class="group bg-white rounded-xl border border-gray-200 transition-all shadow-sm">
+                    <summary class="flex justify-between items-center font-bold cursor-pointer p-5 list-none text-gray-800 text-right">
+                        <span>האם ביטוח משכנתא כולל כיסוי לנזקי צנרת?</span>
+                        <span class="transition group-open:rotate-180 text-bestie-red"><i class="fas fa-chevron-down"></i></span>
+                    </summary>
+                    <div class="text-gray-600 p-5 border-t border-gray-100 text-sm leading-relaxed text-right">
+                        כן, ביטוח משכנתא כולל ביטוח מבנה המכיל את הכיסוי הבסיסי לנזקי מים וצנרת. עם זאת, הוא אינו מכסה את תכולת הדירה (מכשירי חשמל, רהיטים וכו') – לצורך כך יש לרכוש ביטוח תכולה בנפרד.
+                    </div>
+                </details>
+                <details class="group bg-white rounded-xl border border-gray-200 transition-all shadow-sm">
+                    <summary class="flex justify-between items-center font-bold cursor-pointer p-5 list-none text-gray-800 text-right">
+                        <span>האם ביטוח דירה מכסה נזק שנגרם לשכן?</span>
+                        <span class="transition group-open:rotate-180 text-bestie-red"><i class="fas fa-chevron-down"></i></span>
+                    </summary>
+                    <div class="text-gray-600 p-5 border-t border-gray-100 text-sm leading-relaxed text-right">
+                        נזק שנגרם לדירת השכן כתוצאה מנזילה בדירה שלכם מכוסה רק במידה ויש לכם כיסוי <strong>צד ג׳ לדירה</strong>. מדובר בכיסוי קריטי במיוחד במקרים של פיצוצי צנרת שעלולים לחלחל למטה.
+                    </div>
+                </details>
+            </div>
+        </div>
+    </div>
+
+    <!-- 7. INTERNAL LINKS SECTION -->
+    <div class="py-16 bg-white section-divider">
+        <div class="max-w-6xl mx-auto px-4 text-center">
+            <h2 class="text-2xl font-black mb-8 text-gray-800 uppercase tracking-widest">כיסויים והרחבות נוספים בביטוח דירה</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto">
+                <a href="#" class="flex flex-col items-center justify-center p-4 bg-gray-50 border border-gray-100 rounded-xl hover:border-bestie-red hover:bg-white hover:shadow-md transition group text-right">
+                    <span class="font-bold text-gray-700 text-sm group-hover:text-bestie-red transition mb-1">ביטוח רעידת אדמה</span>
+                    <span class="text-[10px] text-gray-400">כיסוי למבנה ותכולה</span>
+                </a>
+                <a href="#" class="flex flex-col items-center justify-center p-4 bg-gray-50 border border-gray-100 rounded-xl hover:border-bestie-red hover:bg-white hover:shadow-md transition group text-right">
+                    <span class="font-bold text-gray-700 text-sm group-hover:text-bestie-red transition mb-1">ביטוח צד ג׳ לדירה</span>
+                    <span class="text-[10px] text-gray-400">כיסוי נזקים לצד שלישי</span>
+                </a>
+                <a href="#" class="flex flex-col items-center justify-center p-4 bg-gray-50 border border-gray-100 rounded-xl hover:border-bestie-red hover:bg-white hover:shadow-md transition group text-right">
+                    <span class="font-bold text-gray-700 text-sm group-hover:text-bestie-red transition mb-1">ביטוח שריפה לדירה</span>
+                    <span class="text-[10px] text-gray-400">הגנה מנזקי אש ועשן</span>
+                </a>
+                <a href="#" class="flex flex-col items-center justify-center p-4 bg-gray-50 border border-gray-100 rounded-xl hover:border-bestie-red hover:bg-white hover:shadow-md transition group text-right">
+                    <span class="font-bold text-gray-700 text-sm group-hover:text-bestie-red transition mb-1">ביטוח תכשיטים</span>
+                    <span class="text-[10px] text-gray-400">הערכה וכיסוי מחוץ לבית</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- FINAL SUMMARY CTA - BESTIE RED BACKGROUND -->
+    <div class="py-20 bg-bestie-red text-center relative overflow-hidden">
+        <div class="max-w-4xl mx-auto px-4 relative z-10 text-white">
+            <h2 class="text-3xl md:text-4xl font-black mb-8 leading-tight">
+                הגיע הזמן למצוא את הביטוח המשתלם ביותר
+            </h2>
+            <button class="bg-white text-bestie-red px-16 py-5 rounded-full font-bold text-xl shadow-2xl transition hover:scale-105 active:scale-95">
+                השוו הצעות ביטוח דירה עכשיו
+            </button>
+        </div>
+        <!-- Decorative subtle background circle for modern look -->
+        <div class="absolute -top-24 -left-24 w-64 h-64 bg-white opacity-10 rounded-full blur-3xl"></div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="bg-black text-gray-500 py-10 text-center text-sm border-t border-gray-800">
+        <div class="mb-4 font-black text-white text-2xl tracking-tighter">bestie</div>
+        <div class="flex justify-center gap-10 mb-8 text-xl text-white">
+            <a href="#" class="hover:text-bestie-red transition"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="hover:text-bestie-red transition"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="hover:text-bestie-red transition"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+        <p>&copy; 2026 כל הזכויות שמורות לבסטי. ט.ל.ח</p>
+    </footer>
+
+    <!-- INTERACTIVE ACCORDION SCRIPT -->
+    <script>
+        function toggleAccordion(id) {
+            const content = document.getElementById('content-' + id);
+            const icon = document.getElementById('icon-' + id);
+            
+            if (content.classList.contains('hidden')) {
+                content.classList.remove('hidden');
+                icon.classList.add('rotate-180');
+            } else {
+                content.classList.add('hidden');
+                icon.classList.remove('rotate-180');
+            }
+        }
+    </script>
+
+</body>
+</html>
